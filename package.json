@@ -1,0 +1,11 @@
+{
+  "name": "svg-to-mp4-converter",
+  "version": "1.0.0",
+  "description": "将 SVG 动画转换为 MP4 视频",
+  "scripts": {
+    "convert": "node convert-simple.js"
+  },
+  "dependencies": {
+    "puppeteer": "^21.0.0"
+  }
+}
